@@ -1,0 +1,173 @@
+/* ─── Product Page CSS ─────────── */
+/* (supplements style.css for product.html) */
+
+/* Sticky image column on desktop */
+@media (min-width: 901px) {
+    .gallery-sticky {
+        position: sticky;
+        top: calc(72px + 36px + 2rem);
+    }
+}
+
+/* Zoom effect on gallery hover */
+.gallery-main::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(28, 15, 5, 0);
+    transition: background 0.3s;
+    pointer-events: none;
+}
+
+.gallery-main:hover::after {
+    background: rgba(28, 15, 5, 0.04);
+}
+
+/* Size selector */
+.size-variants {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.size-btn {
+    padding: 0.45rem 1rem;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    background: var(--white);
+    transition: var(--transition);
+}
+
+.size-btn.active,
+.size-btn:hover {
+    border-color: var(--brown-dark);
+    background: var(--brown-dark);
+    color: var(--cream);
+}
+
+/* Availability badge */
+.in-stock {
+    color: #2e7d32;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.in-stock i {
+    margin-right: 0.3rem;
+}
+
+/* Reviews section */
+.reviews-section {
+    padding: 5rem 0;
+    border-top: 1px solid var(--border);
+}
+
+.reviews-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2.5rem;
+}
+
+.rating-summary {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.rating-big {
+    font-size: 3rem;
+    font-weight: 700;
+    font-family: var(--font-serif);
+}
+
+.rating-breakdown {
+    flex: 1;
+}
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.35rem;
+}
+
+.rating-label {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    width: 32px;
+}
+
+.rating-bar {
+    flex: 1;
+    height: 6px;
+    background: var(--border);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.rating-fill {
+    height: 100%;
+    background: var(--gold);
+    border-radius: 3px;
+}
+
+.review-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.review-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+}
+
+.review-card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.reviewer-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--tan-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: var(--brown-warm);
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.reviewer-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.reviewer-date {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.review-text {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 680px) {
+    .review-cards {
+        grid-template-columns: 1fr;
+    }
+}

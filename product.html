@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title id="page-title">Product – LeatherLux</title>
+    <meta name="description" id="page-desc" content="Premium leatherite product by LeatherLux." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/product.css" />
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-inner">
+            <span>✦ Free Shipping on Orders Above ₹1499 ✦</span>
+            <span>✦ Handcrafted Premium Leatherite Products ✦</span>
+            <span>✦ Easy Returns Within 7 Days ✦</span>
+            <span>✦ Free Shipping on Orders Above ₹1499 ✦</span>
+            <span>✦ Handcrafted Premium Leatherite Products ✦</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner container">
+            <nav class="nav-left">
+                <ul>
+                    <li><a href="collections.html">Shop</a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-inner container">
+                                <div class="mega-col">
+                                    <h4>By Category</h4>
+                                    <ul>
+                                        <li><a href="collections.html?cat=dining">Dining</a></li>
+                                        <li><a href="collections.html?cat=home-decor">Home Decor</a></li>
+                                        <li><a href="collections.html?cat=storage">Storage</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-col">
+                                    <h4>By Product</h4>
+                                    <ul>
+                                        <li><a href="collections.html?prod=coaster-set">Coaster Sets</a></li>
+                                        <li><a href="collections.html?prod=placemats">Placemats</a></li>
+                                        <li><a href="collections.html?prod=jewelry-box">Jewellery Boxes</a></li>
+                                        <li><a href="collections.html?prod=butler-tray">Butler Tray Tables</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-col">
+                                    <h4>By Collection</h4>
+                                    <ul>
+                                        <li><a href="collections.html?col=desert-dream">Desert Dream</a></li>
+                                        <li><a href="collections.html?col=celestial-charm">Celestial Charm</a></li>
+                                        <li><a href="collections.html?col=emerald-essence">Emerald Essence</a></li>
+                                        <li><a href="collections.html?col=tangerine-twilight">Tangerine Twilight</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="mega-featured">
+                                    <img src="images/hero_banner.png" alt="Collection" />
+                                    <a href="collections.html" class="btn-featured">View All Products</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="collections.html?cat=dining">Dining</a></li>
+                    <li><a href="collections.html?cat=home-decor">Home Decor</a></li>
+                </ul>
+            </nav>
+            <div class="logo"><a href="index.html"><span class="logo-l">Leather</span><span
+                        class="logo-lux">Lux</span></a></div>
+            <div class="nav-right">
+                <a href="collections.html?cat=storage" class="nav-link-text">Storage</a>
+                <button class="icon-btn" id="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" id="wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i><span
+                        class="badge" id="wishlist-count">0</span></button>
+                <button class="icon-btn" id="cart-btn" aria-label="Cart"><i class="fas fa-shopping-bag"></i><span
+                        class="badge" id="cart-count">0</span></button>
+                <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu"><i
+                        class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="mobile-menu-close" id="mobile-close-btn"><i class="fas fa-times"></i></button>
+        <div class="mobile-menu-logo">LeatherLux</div>
+        <nav>
+            <ul>
+                <li><a href="collections.html">Shop All</a></li>
+                <li><a href="collections.html?cat=dining">Dining</a></li>
+                <li><a href="collections.html?cat=home-decor">Home Decor</a></li>
+                <li><a href="collections.html?cat=storage">Storage</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Search Panel -->
+    <div class="search-panel" id="search-panel">
+        <div class="search-panel-inner">
+            <input type="text" id="search-input" placeholder="Search for products..." />
+            <button id="search-close"><i class="fas fa-times"></i></button>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>Your Cart (<span id="cart-item-count">0</span>)</h3>
+            <button id="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your cart is empty</p>
+                <a href="collections.html" class="btn btn-primary">Continue Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cart-footer" style="display:none;">
+            <div class="cart-subtotal"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+            <p class="cart-note">Shipping & taxes calculated at checkout</p>
+            <a href="checkout.html" class="btn btn-primary btn-full">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="product-page">
+            <div class="container">
+                <!-- Breadcrumb -->
+                <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <a href="collections.html">Shop</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span id="breadcrumb-product">Product</span>
+                </nav>
+
+                <!-- Product Layout -->
+                <div class="product-layout">
+                    <!-- Gallery Column -->
+                    <div class="gallery-sticky">
+                        <div class="gallery-main" id="gallery-main">
+                            <img src="images/coaster_set.png" alt="Product" id="gallery-main-img" />
+                        </div>
+                        <div class="gallery-thumb-row" id="gallery-thumbs"></div>
+                    </div>
+
+                    <!-- Product Details -->
+                    <div class="product-details-panel">
+                        <div class="product-category-label" id="prod-collection">Collection</div>
+                        <h1 class="product-title" id="prod-title">Product Name</h1>
+
+                        <!-- Rating -->
+                        <div class="product-rating">
+                            <div class="stars" id="prod-stars">★★★★★</div>
+                            <span class="review-count" id="prod-reviews">(0 reviews)</span>
+                            <span class="in-stock" id="prod-stock"><i class="fas fa-circle-check"></i> In Stock</span>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="product-price-wrap">
+                            <span class="product-price-main" id="prod-price">₹0</span>
+                            <span class="product-price-mrp" id="prod-mrp"></span>
+                            <span class="product-discount" id="prod-discount" style="display:none;"></span>
+                        </div>
+
+                        <hr class="product-divider" />
+
+                        <!-- Colour Variant -->
+                        <div id="colour-section">
+                            <p class="variant-label">Colour: <span id="selected-colour-name">Tan</span></p>
+                            <div class="colour-variants" id="colour-variants"></div>
+                        </div>
+
+                        <!-- Size / Set Variant -->
+                        <div id="size-section">
+                            <p class="variant-label">Size: <span id="selected-size-name"></span></p>
+                            <div class="size-variants" id="size-variants"></div>
+                        </div>
+
+                        <!-- Quantity -->
+                        <p class="variant-label" style="margin-bottom:0.75rem;">Quantity</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn" id="qty-dec" aria-label="Decrease">−</button>
+                            <div class="qty-display" id="qty-display">1</div>
+                            <button class="qty-btn" id="qty-inc" aria-label="Increase">+</button>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="product-actions-panel">
+                            <button class="btn btn-primary" id="add-to-cart-btn" style="flex:1;">
+                                <i class="fas fa-shopping-bag"></i> Add to Cart
+                            </button>
+                            <button class="btn-wishlist" id="wishlist-product-btn" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+
+                        <hr class="product-divider" />
+
+                        <!-- Trust Badges -->
+                        <div class="trust-badges">
+                            <div class="trust-badge"><i class="fas fa-truck-fast"></i><span>Free shipping on orders
+                                    above ₹1499</span></div>
+                            <div class="trust-badge"><i class="fas fa-shield-halved"></i><span>Premium leatherite —
+                                    quality guaranteed</span></div>
+                            <div class="trust-badge"><i class="fas fa-rotate-left"></i><span>Easy 7-day returns &
+                                    replacements</span></div>
+                            <div class="trust-badge"><i class="fas fa-gift"></i><span>Beautifully gift-boxed — ready to
+                                    give</span></div>
+                        </div>
+
+                        <!-- Tabs -->
+                        <div class="description-tabs">
+                            <div class="tab-headers">
+                                <button class="tab-header active" data-tab="description"
+                                    id="tab-description">Description</button>
+                                <button class="tab-header" data-tab="features" id="tab-features">Features</button>
+                                <button class="tab-header" data-tab="details" id="tab-details">Details</button>
+                                <button class="tab-header" data-tab="shipping" id="tab-shipping">Shipping</button>
+                            </div>
+                            <div class="tab-content active" data-panel="description" id="panel-description">
+                                <p id="prod-description">Loading…</p>
+                            </div>
+                            <div class="tab-content" data-panel="features" id="panel-features">
+                                <ul id="prod-features"></ul>
+                            </div>
+                            <div class="tab-content" data-panel="details" id="panel-details">
+                                <p><strong>Material:</strong> <span id="prod-material">—</span></p>
+                                <p style="margin-top:0.75rem;"><strong>Dimensions:</strong> <span
+                                        id="prod-dimensions">—</span></p>
+                                <p style="margin-top:0.75rem;"><em>Colors may vary slightly due to lighting and screen
+                                        differences.</em></p>
+                            </div>
+                            <div class="tab-content" data-panel="shipping" id="panel-shipping">
+                                <ul>
+                                    <li>Free shipping on all orders above ₹1499</li>
+                                    <li>Standard delivery: 5–7 business days</li>
+                                    <li>Express delivery: 2–3 business days (additional charges apply)</li>
+                                    <li>All orders shipped via trusted courier partners</li>
+                                    <li>7-day hassle-free return & replacement policy</li>
+                                    <li>Gift wrapping available at checkout</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <section class="related-products">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-tag">You May Also Like</span>
+                        <h2 class="section-title">Related Products</h2>
+                    </div>
+                    <div class="related-products-grid" id="related-products-grid">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reviews Section -->
+            <section class="reviews-section container">
+                <div class="reviews-header">
+                    <h2 style="font-family:var(--font-serif); font-size:1.8rem; font-weight:500;">Customer Reviews</h2>
+                    <a href="#" class="btn btn-outline" style="font-size:0.78rem;" id="write-review-btn">Write a
+                        Review</a>
+                </div>
+                <div style="display:flex; gap:3rem; align-items:flex-start; flex-wrap:wrap; margin-bottom:3rem;">
+                    <div class="rating-summary">
+                        <div>
+                            <div class="rating-big" id="rating-big">4.8</div>
+                            <div class="stars" id="summary-stars" style="font-size:1.1rem;">★★★★★</div>
+                            <p style="font-size:0.8rem; color:var(--text-muted); margin-top:0.3rem;" id="summary-total">
+                                0 reviews</p>
+                        </div>
+                    </div>
+                    <div class="rating-breakdown" style="flex:1; max-width:300px;">
+                        <div class="rating-row"><span class="rating-label">5★</span>
+                            <div class="rating-bar">
+                                <div class="rating-fill" style="width:75%"></div>
+                            </div><span style="font-size:0.78rem; color:var(--text-muted); width:28px;">75%</span>
+                        </div>
+                        <div class="rating-row"><span class="rating-label">4★</span>
+                            <div class="rating-bar">
+                                <div class="rating-fill" style="width:15%"></div>
+                            </div><span style="font-size:0.78rem; color:var(--text-muted); width:28px;">15%</span>
+                        </div>
+                        <div class="rating-row"><span class="rating-label">3★</span>
+                            <div class="rating-bar">
+                                <div class="rating-fill" style="width:7%"></div>
+                            </div><span style="font-size:0.78rem; color:var(--text-muted); width:28px;">7%</span>
+                        </div>
+                        <div class="rating-row"><span class="rating-label">2★</span>
+                            <div class="rating-bar">
+                                <div class="rating-fill" style="width:2%"></div>
+                            </div><span style="font-size:0.78rem; color:var(--text-muted); width:28px;">2%</span>
+                        </div>
+                        <div class="rating-row"><span class="rating-label">1★</span>
+                            <div class="rating-bar">
+                                <div class="rating-fill" style="width:1%"></div>
+                            </div><span style="font-size:0.78rem; color:var(--text-muted); width:28px;">1%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-cards" id="review-cards">
+                    <!-- Rendered by JS -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">LeatherLux</div>
+                    <p>Premium leatherite home decor & dining accessories for the discerning home. Crafted with love in
+                        India.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="collections.html?cat=home-decor">Home Decor</a></li>
+                        <li><a href="collections.html?cat=dining">Dining</a></li>
+                        <li><a href="collections.html?cat=storage">Storage</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About LeatherLux</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Return & Replacement Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> New Delhi, India</li>
+                        <li><i class="fas fa-envelope"></i> hello@leatherlux.in</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 LeatherLux. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart" style="color:#c2571a;"></i> in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/store.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        /* ── Product Page Logic ──────────────────── */
+        const REVIEWS_POOL = [
+            { name: 'Priya Mehra', rating: 5, date: 'Jan 2025', text: 'Absolutely gorgeous! The leatherite quality is exceptional — it looks and feels premium. The coasters fit perfectly on our dining table and everyone who visits asks where I got them from.' },
+            { name: 'Rahul Sharma', rating: 5, date: 'Dec 2024', text: 'Bought this as a housewarming gift and my friends were blown away. The packaging is elegant and the product itself feels luxurious. Will definitely be ordering more.' },
+            { name: 'Ananya Singh', rating: 4, date: 'Jan 2025', text: 'Great quality leatherite, easy to clean. Slight colour difference from photos but overall very satisfied. Delivery was quick and packaging was beautiful.' },
+            { name: 'Vikram Kapoor', rating: 5, date: 'Feb 2025', text: 'These are the best leatherite products I have ever purchased. The hand-stitching is perfect and the material is durable yet elegant. Highly recommend LeatherLux!' },
+            { name: 'Meera Nair', rating: 5, date: 'Nov 2024', text: 'Upgraded my entire dining setup with LeatherLux products. The coasters and placemats together look stunning. Premium quality at a great price.' },
+            { name: 'Arjun Patel', rating: 4, date: 'Jan 2025', text: 'Very good quality product. The size is perfect and it wipes clean easily. The stitching is solid and there are no loose threads. Delivery was on time.' },
+        ];
+
+        let currentProduct = null;
+        let selectedColour = null;
+        let selectedSize = null;
+        let qty = 1;
+
+        function renderStars(rating) {
+            const full = Math.floor(rating);
+            const half = rating % 1 >= 0.5;
+            let html = '';
+            for (let i = 0; i < full; i++) html += '★';
+            if (half) html += '½';
+            for (let i = full + (half ? 1 : 0); i < 5; i++) html += '☆';
+            return html;
+        }
+
+        function loadProduct() {
+            const params = new URLSearchParams(window.location.search);
+            const id = params.get('id') || PRODUCTS[0].id;
+            const product = Store.getProduct(id) || PRODUCTS[0];
+            currentProduct = product;
+
+            // Meta
+            document.getElementById('page-title').textContent = `${product.name} – LeatherLux`;
+            document.getElementById('page-desc').setAttribute('content', product.description.slice(0, 160));
+            document.getElementById('breadcrumb-product').textContent = product.name;
+
+            // Gallery
+            const mainImg = document.getElementById('gallery-main-img');
+            mainImg.src = product.images[0];
+            mainImg.alt = product.name;
+            const thumbsDiv = document.getElementById('gallery-thumbs');
+            thumbsDiv.innerHTML = product.images.map((src, i) => `
+      <div class="gallery-thumb ${i === 0 ? 'active' : ''}" data-idx="${i}" onclick="setGalleryImg(${i})">
+        <img src="${src}" alt="${product.name} view ${i + 1}" />
+      </div>`).join('');
+
+            // Info
+            document.getElementById('prod-collection').textContent = product.collection;
+            document.getElementById('prod-title').textContent = product.name;
+            document.getElementById('prod-stars').textContent = renderStars(product.rating);
+            document.getElementById('prod-reviews').textContent = `(${product.reviews} reviews)`;
+            document.getElementById('prod-price').textContent = `₹${product.price.toLocaleString('en-IN')}`;
+
+            if (product.mrp > product.price) {
+                document.getElementById('prod-mrp').textContent = `₹${product.mrp.toLocaleString('en-IN')}`;
+                const disc = Math.round((1 - product.price / product.mrp) * 100);
+                const discEl = document.getElementById('prod-discount');
+                discEl.textContent = `${disc}% OFF`;
+                discEl.style.display = 'inline-block';
+            }
+
+            // Colour variants
+            selectedColour = product.colours[0];
+            const colDiv = document.getElementById('colour-variants');
+            colDiv.innerHTML = product.colours.map((c, i) => `
+      <button class="colour-dot ${i === 0 ? 'active' : ''}" style="background:${c};"
+        onclick="selectColour(${i}, '${c}')" title="${c}" aria-label="Colour ${i + 1}"></button>`
+            ).join('');
+
+            // Size variants
+            selectedSize = product.sizes[0];
+            document.getElementById('selected-size-name').textContent = selectedSize;
+            const sizeDiv = document.getElementById('size-variants');
+            sizeDiv.innerHTML = product.sizes.map((s, i) => `
+      <button class="size-btn ${i === 0 ? 'active' : ''}" onclick="selectSize('${s}', this)">${s}</button>`
+            ).join('');
+
+            // Tabs
+            document.getElementById('prod-description').textContent = product.description;
+            document.getElementById('prod-features').innerHTML = product.features.map(f => `<li>${f}</li>`).join('');
+            document.getElementById('prod-material').textContent = product.material;
+            document.getElementById('prod-dimensions').textContent = product.dimensions;
+
+            // Wishlist button state
+            const wBtn = document.getElementById('wishlist-product-btn');
+            if (Store.isWishlisted(product.id)) {
+                wBtn.classList.add('active');
+                wBtn.innerHTML = '<i class="fas fa-heart"></i>';
+            }
+
+            // Reviews
+            document.getElementById('rating-big').textContent = product.rating;
+            document.getElementById('summary-stars').textContent = renderStars(product.rating);
+            document.getElementById('summary-total').textContent = `${product.reviews} reviews`;
+            const reviewCards = document.getElementById('review-cards');
+            reviewCards.innerHTML = REVIEWS_POOL.map(r => `
+      <div class="review-card">
+        <div class="review-card-header">
+          <div class="reviewer-avatar">${r.name[0]}</div>
+          <div>
+            <div class="reviewer-name">${r.name}</div>
+            <div style="display:flex;gap:0.4rem;align-items:center;">
+              <span style="color:var(--gold);font-size:0.8rem;">${'★'.repeat(r.rating)}</span>
+              <span class="reviewer-date">${r.date}</span>
+            </div>
+          </div>
+        </div>
+        <p class="review-text">${r.text}</p>
+      </div>`
+            ).join('');
+
+            // Related
+            const related = Store.getRelated(product.id, 4);
+            const relGrid = document.getElementById('related-products-grid');
+            relGrid.innerHTML = related.map(p => buildProductCard(p)).join('');
+
+            initReveal();
+        }
+
+        window.setGalleryImg = function (idx) {
+            const imgs = currentProduct.images;
+            document.getElementById('gallery-main-img').src = imgs[idx];
+            document.querySelectorAll('.gallery-thumb').forEach((t, i) =>
+                t.classList.toggle('active', i === idx));
+        };
+
+        window.selectColour = function (idx, colour) {
+            selectedColour = colour;
+            document.querySelectorAll('.colour-dot').forEach((d, i) =>
+                d.classList.toggle('active', i === idx));
+        };
+
+        window.selectSize = function (size, btn) {
+            selectedSize = size;
+            document.getElementById('selected-size-name').textContent = size;
+            document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        };
+
+        // Quantity
+        document.getElementById('qty-inc')?.addEventListener('click', () => {
+            qty = Math.min(qty + 1, 10);
+            document.getElementById('qty-display').textContent = qty;
+        });
+        document.getElementById('qty-dec')?.addEventListener('click', () => {
+            qty = Math.max(qty - 1, 1);
+            document.getElementById('qty-display').textContent = qty;
+        });
+
+        // Add to cart
+        document.getElementById('add-to-cart-btn')?.addEventListener('click', () => {
+            if (!currentProduct) return;
+            for (let i = 0; i < qty; i++) Store.addToCart(currentProduct.id, 1, selectedColour, selectedSize);
+            showToast(`✓  ${qty > 1 ? qty + '× ' : ''}Added to cart!`);
+            openCart();
+        });
+
+        // Wishlist
+        document.getElementById('wishlist-product-btn')?.addEventListener('click', function () {
+            if (!currentProduct) return;
+            const now = Store.toggleWishlist(currentProduct.id);
+            this.classList.toggle('active', now);
+            this.innerHTML = now ? '<i class="fas fa-heart"></i>' : '<i class="far fa-heart"></i>';
+            showToast(now ? '♡  Added to wishlist' : 'Removed from wishlist');
+        });
+
+        // Tabs
+        document.querySelectorAll('.tab-header').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tab = btn.dataset.tab;
+                document.querySelectorAll('.tab-header').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(p => p.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById(`panel-${tab}`)?.classList.add('active');
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', loadProduct);
+    </script>
+</body>
+
+</html>
